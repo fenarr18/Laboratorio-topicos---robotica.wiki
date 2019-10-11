@@ -19,3 +19,19 @@ Finalmente se implementa dentro del montaje experimental, específicamente en la
 ![](https://scontent-scl2-1.xx.fbcdn.net/v/t1.0-9/71758878_10221094451057232_8328555539634061312_n.jpg?_nc_cat=109&_nc_oc=AQmJxGx6AshlZM-ZcA5VmoMjYMBhxGHYCDAZ3MANdQ49e-9GiZ-dCcY3RmYM0MW8i80&_nc_ht=scontent-scl2-1.xx&oh=d94e8333ff01b81eef7c5a96dd144232&oe=5E1915CB)
 
 Imagen 2.
+
+A continuación se presenta esquemas eléctricos para cada uno de los circuitos descritos y trabajado en la experiencia. Donde la primera (imagen 3) corresponde al circuito donde se trabajo únicamente con la residencia, mientras que la segunda (imagen 4) corresponde a la segunda configuración. 
+
+![](https://scontent-scl2-1.xx.fbcdn.net/v/t1.0-9/72477607_10221095307438641_4973710022988005376_n.jpg?_nc_cat=102&_nc_oc=AQkxP13FTlnMb2BGPn0Oy7RgnUgCsF8D0gO4GRvQZLyLaG5bNvMUwwIED37kuRa90Sk&_nc_ht=scontent-scl2-1.xx&oh=9c2e6098ebba7a474c31b075a2f1c619&oe=5E2D4B76)
+
+Imagen 3
+
+![](https://scontent-scl2-1.xx.fbcdn.net/v/t1.0-9/71788765_10221095427321638_7017390010865287168_n.jpg?_nc_cat=109&_nc_oc=AQk144lzaSLT-G2BPqQum9cZM94RXqBdYwEE86LD3E4mH-HCUY4ahYs_M2jo_SNwzfw&_nc_ht=scontent-scl2-1.xx&oh=faf7c79038d374bfebb809e6de9ec688&oe=5E1C64FF)
+
+Imagen 4
+
+## Preguntas planteadas
+* ¿Qué es un LED?
+
+Constituye un tipo especial de semiconductor, cuya principal característica es producir luz visible cuando la corriente eléctrica atraviesa el chip que lo polariza directamente. 
+
