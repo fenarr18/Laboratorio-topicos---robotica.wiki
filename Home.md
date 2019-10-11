@@ -10,9 +10,11 @@ La experiencia da inicio con la explicación guiada por el profesor a cargo, don
 
 Imagen 1.
 
-Luego, con la implementación de un programa en la placa de Arduino, se genera un código, que tenga la capacidad de  encender y apagar el LED con un desfase seleccionado previamente y programado (en milisegundos) en el código inicial subido en la sección "code".
+Luego, con la implementación de un programa en la placa de Arduino, se genera un código, que tenga la capacidad de  encender y apagar el LED con un desfase seleccionado previamente y programado (en milisegundos) en el código inicial subido en la sección "code" dentro de una rama "secundaria" llamada "Primer código".
 
-Luego se implementa dentro del montaje experimental, específicamente en la protoboard, un potenciometro en conexión en serie, con la finalidad de disminuir y aumentar a la potencia lumínica que emitirá el LED como y cuando el usuario lo desee, entre el LED y la conexión dirigida a los terminales negativos de la protoboard, 
+Una vez obtenida la operación de prendido y pagado del LED, se implementa ese programa dentro de un ciclo "for", con la finalidad de retratar y generar un desfase en el encendido y apagado de este mismo, de esta manera, el tiempo que demora en realizar la operación se hara cada vez mas pequeño o grande según se desee, y que para este caso se hará mas pequeño, dicho código con la inclusión del ciclo se encuentra dentro de la misma sección "code", pero esta dentro de la rama "master" llamada "Arduino".
+
+Finalmente se implementa dentro del montaje experimental, específicamente en la protoboard, un potenciometro en conexión en serie, con la finalidad de disminuir y aumentar a la potencia lumínica que emitirá el LED como y cuando el usuario lo desee, entre el LED y la conexión dirigida a los terminales negativos de la protoboard, 
 
 ![](https://scontent-scl2-1.xx.fbcdn.net/v/t1.0-9/71758878_10221094451057232_8328555539634061312_n.jpg?_nc_cat=109&_nc_oc=AQmJxGx6AshlZM-ZcA5VmoMjYMBhxGHYCDAZ3MANdQ49e-9GiZ-dCcY3RmYM0MW8i80&_nc_ht=scontent-scl2-1.xx&oh=d94e8333ff01b81eef7c5a96dd144232&oe=5E1915CB)
 
