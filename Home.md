@@ -4,4 +4,16 @@
 En la presente experiencia, se describen los pasos a seguir para la activación de un led y modificación de su ciclo de prendido y apagado mediante la utilización de una placa de Arduino y su respectiva programación, mediante la utilización de un ciclo "for" con la finalidad de retardar el ciclo durante un periodo dado.
 
 ## Metodología experimental
-La experiencia da inicio con la explicación guiada por el profesor a cargo, donde se da a conocer la utilización del programa señalado (Arduino), luego para comenzar con el montaje se conecta la placa Arduino mediante el cable usb al computador y se arma una cofiguracion basada en una protoboard, con un LED, una resistencia  conectados a la placa Arduino, 
+La experiencia da inicio con la explicación guiada por el profesor a cargo, donde se da a conocer la utilización del programa señalado (Arduino), para luego comenzar con el montaje, en donde se conecta la placa Arduino mediante el cable usb al computador y se arma una configuración basada en una protoboard, con un LED y una resistencia  conectados a la placa Arduino, como se muestra en la imagen (imagen 1), con la finalidad de únicamente encender el LED y comprobar las conexiones.
+
+![](https://scontent-scl2-1.xx.fbcdn.net/v/t1.0-9/72480658_10221094503698548_6845621615724593152_n.jpg?_nc_cat=105&_nc_oc=AQmECCSISvBZdQiO9f_naX5Ys9tDED3WRomzt_CCVG1GwcGOQLSWPDcVKTX3U9K5Tcc&_nc_ht=scontent-scl2-1.xx&oh=60d26ae88e77ccdad6df03e18063360f&oe=5E2AA1FA)
+
+Imagen 1.
+
+Luego, con la implementación de un programa en la placa de Arduino, se genera un código, que tenga la capacidad de  encender y apagar el LED con un desfase seleccionado previamente y programado (en milisegundos) en el código inicial subido en la sección "code".
+
+Luego se implementa dentro del montaje experimental, específicamente en la protoboard, un potenciometro en conexión en serie, con la finalidad de disminuir y aumentar a la potencia lumínica que emitirá el LED como y cuando el usuario lo desee, entre el LED y la conexión dirigida a los terminales negativos de la protoboard, 
+
+![](https://scontent-scl2-1.xx.fbcdn.net/v/t1.0-9/71758878_10221094451057232_8328555539634061312_n.jpg?_nc_cat=109&_nc_oc=AQmJxGx6AshlZM-ZcA5VmoMjYMBhxGHYCDAZ3MANdQ49e-9GiZ-dCcY3RmYM0MW8i80&_nc_ht=scontent-scl2-1.xx&oh=d94e8333ff01b81eef7c5a96dd144232&oe=5E1915CB)
+
+Imagen 2.
