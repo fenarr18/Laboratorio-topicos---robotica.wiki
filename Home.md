@@ -20,18 +20,17 @@ Finalmente se implementa dentro del montaje experimental, específicamente en la
 
 Imagen 2.
 
-A continuación se presenta esquemas eléctricos para cada uno de los circuitos descritos y trabajado en la experiencia. Donde la primera (imagen 3) corresponde al circuito donde se trabajo únicamente con la residencia, mientras que la segunda (imagen 4) corresponde a la segunda configuración. 
+A continuación se presenta esquemas eléctricos para cada uno de los circuitos descritos y trabajado en la experiencia. Donde la primera (imagen 3) corresponde al circuito donde se trabajo únicamente con la residencia y en el cual se conectó a tierra (GND) uno de las conexiones dirigidas al LED, y en serie su respectiva resistencia al pin 13, mientras que la segunda (imagen 4) corresponde a la segunda configuración, donde la conexión a tierra es la misma con la diferencia que entre las lineas se encuentra el potenciometro mencionado y una conexión en paralelo a la misma resistencia. 
 
-![](https://scontent-scl2-1.xx.fbcdn.net/v/t1.0-9/72477607_10221095307438641_4973710022988005376_n.jpg?_nc_cat=102&_nc_oc=AQkxP13FTlnMb2BGPn0Oy7RgnUgCsF8D0gO4GRvQZLyLaG5bNvMUwwIED37kuRa90Sk&_nc_ht=scontent-scl2-1.xx&oh=9c2e6098ebba7a474c31b075a2f1c619&oe=5E2D4B76)
+![](https://scontent-scl2-1.xx.fbcdn.net/v/t1.0-9/73192119_10221095552964779_493168773654642688_n.jpg?_nc_cat=103&_nc_oc=AQmxH41TVKkdLg3XvEgcd0s86l6RCiGXibY81oDKm7wRn4bvucDEqs_syh9lMo0aQ7c&_nc_ht=scontent-scl2-1.xx&oh=d44f538177beea3bc814deacb5057c0d&oe=5E22B400)
 
 Imagen 3
 
-![](https://scontent-scl2-1.xx.fbcdn.net/v/t1.0-9/71788765_10221095427321638_7017390010865287168_n.jpg?_nc_cat=109&_nc_oc=AQk144lzaSLT-G2BPqQum9cZM94RXqBdYwEE86LD3E4mH-HCUY4ahYs_M2jo_SNwzfw&_nc_ht=scontent-scl2-1.xx&oh=faf7c79038d374bfebb809e6de9ec688&oe=5E1C64FF)
+![](https://scontent-scl2-1.xx.fbcdn.net/v/t1.0-9/72289114_10221095549524693_8194738184190427136_n.jpg?_nc_cat=110&_nc_oc=AQkTfmCcTLMTcIJD-zuDmbu3d7iL9SX02d4TP2MS1IxUxnCYwgQ1IuyIdTpE1t3JPa8&_nc_ht=scontent-scl2-1.xx&oh=292113c42523d752469d2fb394855f29&oe=5E1AAAFB)
 
 Imagen 4
 
 ## Preguntas planteadas
 * ¿Qué es un LED?
 
-Constituye un tipo especial de semiconductor, cuya principal característica es producir luz visible cuando la corriente eléctrica atraviesa el chip que lo polariza directamente. 
-
+Constituye un tipo especial de semiconductor, cuya principal característica es producir luz visible cuando la corriente eléctrica atraviesa el chip que lo polariza directamente.
